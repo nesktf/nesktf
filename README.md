@@ -4,7 +4,7 @@ I like to do projects in low level languages like C and C++. My favorite kind of
 - [ranmath](https://github.com/nesktf/ranmath): A linear algebra library that is similar to GLM.
 - [ntfstl](https://github.com/nesktf/ntfstl): General STL like templates for my projects.
 - [kappa_engine](https://github.com/nesktf/kappa_engine): An eternal WIP 3D game engine made with Vulkan.
-- [danmaku_engine](https://github.com/nesktf/danmaku_engine): Another eternal WIP game engine for STG touhou like games with Lua scripts.
+- [kawa_simula](https://github.com/nesktf/kawa_simula): Another eternal WIP game engine for STG touhou like games with Lua scripts.
 - [mikugl](https://github.com/nesktf/mikugl): Model visualizer for MikuMikuDance models for Linux, made with OpenGL.
 - [lora_gps_tracking](https://github.com/nesktf/lora_gps_tracking): Tracking system for car GPS coordinates based on a NodeMCU ESP8266.
 
